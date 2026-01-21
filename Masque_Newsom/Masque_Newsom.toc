@@ -1,7 +1,7 @@
-﻿## Interface: 110200
+﻿## Interface: 120000, 120001, 120002
 ## Title: Masque: |cfff48cbaNewsom|r
 ## Author: Leo
-## Version: 11.2
+## Version: 12.0
 ## DefaultState: enabled
 ## Dependencies: Masque
 ## OptionalDeps: XLoot

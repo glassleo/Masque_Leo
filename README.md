@@ -14,7 +14,6 @@ Also contains a matching skin for [XLoot](https://github.com/Xuerian/XLoot)
 
 Releases can be downloaded from:
 
-- [CurseForge](https://www.curseforge.com/wow/addons/masque_newsom)
-- [Wago Addons](https://addons.wago.io/addons/masque-newsom)
-- [WoWInterface](https://www.wowinterface.com/downloads/info21347-MasqueNewsom.html)
-- [GitHub](https://github.com/glassleo/Masque_Newsom/releases)
+- [CurseForge](https://www.curseforge.com/wow/addons/masque-leo)
+- [GitHub](https://github.com/glassleo/Masque_Leo/releases)
+

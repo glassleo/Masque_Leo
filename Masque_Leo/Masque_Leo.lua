@@ -4,54 +4,54 @@ local Masque = LibStub("Masque", true)
 
 if not Masque then return end
 
-Masque:AddSkin("Newsom", {
+Masque:AddSkin("Leo", {
 	Author = "Leo",
-	Description = "Simple and sleek.\n\nOutline version recommended for bag buttons and debuffs.\nRecommended gloss color: white with 70% alpha.",
-	Websites = { "https://github.com/glassleo/Masque_Newsom", },
-	Version = "10.0.5",
+	Description = "Simple and sleek.\n\nLeo recommended for action bar buttons.\nRecommended Gloss: |cffffffff#ffffff|r with 70% alpha.",
+	Websites = { "https://github.com/glassleo/Masque_Leo", },
+	Version = "12.0.0",
 	Masque_Version = 90002,
 	Shape = "Square",
-	Group = "Newsom",
+	Group = "Leo",
 	Title = "Original",
 	Order = 2,
 
 	Normal = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Normal]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Normal]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		Static = true,
 	},
 	Pushed = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Checked = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Highlight = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		BlendMode = "BLEND",
 	},
 	Border = {
 		Width = 35,
 		Height = 35,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Equipped]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Equipped]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		BlendMode = "ADD",
 	},
 	Gloss = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Gloss]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Gloss]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Disabled = {
@@ -69,7 +69,7 @@ Masque:AddSkin("Newsom", {
 	Backdrop = {
 		Width = 30,
 		Height = 30,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\trinity_button_bg]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\trinity_button_bg]],
 	},
 	Name = {
 		Width = 32,
@@ -122,54 +122,54 @@ Masque:AddSkin("Newsom", {
 }, true)
 
 
-Masque:AddSkin("Newsom Outline", {
+Masque:AddSkin("Leo Outline", {
 	Author = "Leo",
-	Description = "Simple and sleek.\n\nOutline version recommended for bag buttons and debuffs.\nRecommended gloss: white with 70% alpha.",
-	Websites = { "https://github.com/glassleo/Masque_Newsom", },
-	Version = "10.0.5",
+	Description = "Simple and sleek.\n\nLeo Outline recommended for auras and bag buttons.\nRecommended Gloss: |cffffffff#ffffff|r with 70% alpha.",
+	Websites = { "https://github.com/glassleo/Masque_Leo", },
+	Version = "12.0.0",
 	Masque_Version = 90002,
 	Shape = "Square",
-	Group = "Newsom",
+	Group = "Leo",
 	Title = "Outline",
 	Order = 1,
 
 	Normal = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Normal]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Normal]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		Static = true,
 	},
 	Pushed = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Checked = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Highlight = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Highlight]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Highlight]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		BlendMode = "BLEND",
 	},
 	Border = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Equipped2]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Equipped2]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 		BlendMode = "ADD",
 	},
 	Gloss = {
 		Width = 36,
 		Height = 36,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\Gloss]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\Gloss]],
 		TexCoords = {0.14,0.86,0.14,0.86},
 	},
 	Disabled = {
@@ -187,7 +187,7 @@ Masque:AddSkin("Newsom Outline", {
 	Backdrop = {
 		Width = 30,
 		Height = 30,
-		Texture = [[Interface\AddOns\Masque_Newsom\Textures\trinity_button_bg]],
+		Texture = [[Interface\AddOns\Masque_Leo\Textures\trinity_button_bg]],
 	},
 	Name = {
 		Width = 32,
@@ -241,15 +241,15 @@ Masque:AddSkin("Newsom Outline", {
 
 
 if XLoot then
-	XLoot:RegisterSkin("Newsom", {
-		name = "|cfff48cbaNewsom|r",
+	XLoot:RegisterSkin("Leo", {
+		name = "|cfff48cbaLeo|r",
 		row_spacing = 1,
-		texture = [[Interface\AddOns\Masque_Newsom\Textures\Normal]],
-		bar_texture = [[Interface\AddOns\Masque_Newsom\Textures\Statusbar_Tall]],
+		texture = [[Interface\AddOns\Masque_Leo\Textures\Normal]],
+		bar_texture = [[Interface\AddOns\Masque_Leo\Textures\Statusbar_Tall]],
 		size = 16,
 		padding = 7,
 		highlight = {
-			texture = [[Interface\AddOns\Masque_Newsom\Textures\Equipped2]],
+			texture = [[Interface\AddOns\Masque_Leo\Textures\Equipped2]],
 			size = 16,
 			padding = 6,
 			color_mod = .3,

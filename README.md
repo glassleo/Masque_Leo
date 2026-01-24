@@ -1,6 +1,7 @@
 # Masque: Leo
+Previously known as "Masque: Newsom".
 
-A simple and sleek skin for [Masque](https://github.com/SFX-WoW/Masque). Previously known as "Masque: Newsom".
+A simple and sleek skin for [Masque](https://github.com/SFX-WoW/Masque).
 
 ![Preview image](https://cdn-wow.mmoui.com/preview/pvw56604.png)
 
@@ -16,4 +17,5 @@ Releases can be downloaded from:
 
 - [CurseForge](https://www.curseforge.com/wow/addons/masque-leo)
 - [GitHub](https://github.com/glassleo/Masque_Leo/releases)
+
 

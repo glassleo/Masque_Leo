@@ -1,0 +1,36 @@
+name: Update 12.1.7 release notes
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/notes-1217.yml']
+permissions:
+  contents: write
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'END'
+          **Masque: Newsom is now Masque: Leo.** Version 12.1.7 updates the addon for WoW Retail 12.1.7. Both skins keep their original artwork and layout.
+          
+          ### Upgrading from Newsom
+          
+          If your buttons revert to the default skin, open Masque settings and select the new name for each affected group.
+          
+          | Previous skin | Select in Masque | Recommended for |
+          | --- | --- | --- |
+          | Newsom | Leo | Action bars |
+          | Newsom Outline | Leo Outline | Buffs, debuffs, and bag buttons |
+          
+          If you use XLoot, its matching skin is now called **Leo**. For the recommended gloss effect in Masque, choose white (`#FFFFFF`) at 70% opacity.
+          
+          ### Manual installation
+          
+          Download **Masque_Leo.zip** below and extract it into `_retail_/Interface/AddOns/`. The addon folder is now `Masque_Leo`. If you still have `Masque_Newsom` installed, disable the old addon to avoid loading both copies.
+          
+          [Full changelog since 12.0.0](https://github.com/glassleo/Masque_Leo/compare/12.0.0...12.1.7)
+          END
+          gh release edit 12.1.7 --repo glassleo/Masque_Leo --notes-file notes.md
+          gh release view 12.1.7 --repo glassleo/Masque_Leo --json body --jq .body | diff -B notes.md -

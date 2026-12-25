@@ -1,0 +1,20 @@
+name: Rename 12.1.7 release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/notes-1217.yml']
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: glassleo/Masque_Leo
+        run: |
+          gh release view 12.1.7 --json body,assets,tagName > before.json
+          gh release edit 12.1.7 --title 12.1.7
+          gh release view 12.1.7 --json name,body,assets,tagName > after.json
+          jq -e '.name == "12.1.7"' after.json
+          diff <(jq -S '.assets |= map(.id)' before.json) <(jq -S 'del(.name) | .assets |= map(.id)' after.json)

@@ -29,5 +29,5 @@ a GitHub release with generated notes and an installable ZIP. Preview builds use
 `0.0.0`. Update the supported Interface numbers in the source TOC separately.
 
 To also publish to CurseForge project 431247, add a CurseForge upload token
-as the repository Actions secret `CF_API_KEY` before pushing the tag.
+as the repository Actions secret `CURSEFORGE_API_TOKEN` before pushing the tag.
 Without the secret, only GitHub receives the release.

@@ -5,7 +5,6 @@
 ## DefaultState: enabled
 ## Dependencies: Masque
 ## OptionalDeps: XLoot
-## X-Copyright: This addon is released into the Public Domain and may be modified and redistributed in any way.
 ## Category: Masque
 ## X-Category: Interface Enhancements
 ## IconTexture: 4200124

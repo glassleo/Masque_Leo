@@ -1,0 +1,19 @@
+name: Update 12.1.7 release notes
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/notes-1217.yml']
+permissions:
+  contents: write
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'END'
+          Updated for WoW Retail 12.1.7 and 12.1.5.
+          END
+          gh release edit 12.1.7 --repo glassleo/Masque_Leo --notes-file notes.md
+          gh release view 12.1.7 --repo glassleo/Masque_Leo --json body --jq .body | diff -B notes.md -
